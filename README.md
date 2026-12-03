@@ -1,4 +1,4 @@
-# smart-card-js-project
+# smart-card-js-project ---- Advanced E-commerce Application!
 
 Along with Shop ease functionlities we cover
 
