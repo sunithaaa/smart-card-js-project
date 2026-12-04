@@ -10,7 +10,7 @@
 
 <body>
     <!-- header -->
-    <header class="w-full p-8 bg-gray-700 flex justify-between text-white items-center font-bold">
+    <header class="w-full p-8 bg-gray-700 flex justify-between text-white items-center">
         <div>
             <span class="text-white text-3xl">SmartCart</span>
         </div>
@@ -19,7 +19,7 @@
             <input id="searchInput" placeholder="Search Products"
                 class="p-2 w-full bg-transparent outline-none text-gray-800 placeholder-gray-500" />
         </div>
-       <div class="flex justify-between items-center gap-6">
+       <div class="flex justify-between items-center gap-6 font-bold">
          <div>
             🛒Cart(<span id="cartCount">0</span>)
         </div>
@@ -35,6 +35,11 @@
     </header>
 
     <!-- Carousel section -->
+     <main class="p-6">
+       <section id="carouselSection" class="relative overflow-hidden">
+            <div id="carouselSlides" class=""></div>
+        </section>
+     </main>
 
 
     <script src="./index.js" type="module"></script>
