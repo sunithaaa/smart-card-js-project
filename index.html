@@ -1,13 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="./output.css" rel="stylesheet">
     <title>Smart Card - Advanced Ecommerce Application</title>
 </head>
+
 <body>
-    <h1 class="text-3xl underline font-bold">Hello</h1>
+    <!-- header -->
+    <header class="w-full p-8 bg-gray-700 flex justify-between text-white items-center font-bold">
+        <div>
+            <span class="text-white text-3xl">SmartCart</span>
+        </div>
+        <div
+            class="w-[35%] flex items-center bg-white px-3 focus-within:ring-2 focus-within:ring-blue-400 border rounded-lg">
+            <input id="searchInput" placeholder="Search Products"
+                class="p-2 w-full bg-transparent outline-none text-gray-800 placeholder-gray-500" />
+        </div>
+       <div class="flex justify-between items-center gap-6">
+         <div>
+            🛒Cart(<span id="cartCount">0</span>)
+        </div>
+        <button id="themeToggle" type="button" class="flex items-center gap-2 rounded-full
+           bg-gray-600 p-2 border border-gray-500
+           hover:bg-gray-500 transition-colors">
+            <span id="themeIcon">☀️</span>
+            <span id="themeText" class="text-sm">Light Mode</span>
+        </button>
+
+        <div>Login</div>
+       </div>
+    </header>
+
+    <!-- Carousel section -->
+
+
     <script src="./index.js" type="module"></script>
 </body>
+
 </html>
