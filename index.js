@@ -2,6 +2,8 @@ import { products } from "./data.js"
 
 const carouselSection = document.getElementById("carouselSection")
 const carouselSlides = document.getElementById("carouselSlides")
+const prevBtn = document.getElementById("prev");
+const nextBtn = document.getElementById("next")
 
 // const categories = products.map((prod)=>prod.category)
 // console.log(categories)
@@ -12,6 +14,8 @@ const carouselSlides = document.getElementById("carouselSlides")
 // const findCategory = getUniqueCategories.map((category)=>{
 //     return products.find((prod)=>prod.category === category)
 // })
+
+let intiialIndex = 0;
 
 // optimised version
 const getCategories = [...new Set(products.map((prod) => prod.category))]
@@ -58,5 +62,13 @@ function displayCarousel() {
 
 }
 displayCarousel()
+
+prevBtn.addEventListener("click",()=>{
+    intiialIndex--
+})
+
+nextBtn.addEventListener("click",()=>{
+    intiialIndex++
+})
 
 console.log(getCategories)
