@@ -5,6 +5,8 @@ const carouselSlides = document.getElementById("carouselSlides")
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next")
 const categoryContainer = document.getElementById("categoryContainer")
+const categoryFilter = document.getElementById("categoryFilter")
+const brandFilter = document.getElementById("brandFilter")
 
 // const categories = products.map((prod)=>prod.category)
 // console.log(categories)
@@ -21,6 +23,13 @@ let intiialIndex = 0;
 // optimised version
 const getCategories = [...new Set(products.map((prod) => prod.category))]
     .map((category) => products.find((prod) => prod.category === category))
+
+const getBrands = [...new Set(products.map((prod)=>prod.brand))]
+
+const getBrandProducts =  getBrands.map((brand)=>{
+    return products.find((prod)=>prod.brand === brand)
+})
+console.log(getBrandProducts)
 
 
 function displayCarousel() {
@@ -103,3 +112,18 @@ categoryContainer.addEventListener("click",(e)=>{
     console.log(e.target.textContent)
 })
 console.log(getCategories)
+
+const categoryOptions = getCategories.map((cat)=>{
+    return `
+    <option value = ${cat.category}>${cat.category}</option>
+    `
+})
+
+categoryFilter.innerHTML += categoryOptions.join("")
+
+const brandOptions = getBrandProducts.map((b)=>{
+    return `
+    <option value = ${b.brand}>${b.brand}</option>
+    `
+})
+brandFilter.innerHTML += brandOptions.join("")

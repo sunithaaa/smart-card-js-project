@@ -194,6 +194,9 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mr-2 {
+    margin-right: calc(var(--spacing) * 2);
+  }
   .block {
     display: block;
   }
@@ -339,6 +342,9 @@
   .p-10 {
     padding: calc(var(--spacing) * 10);
   }
+  .p-43 {
+    padding: calc(var(--spacing) * 43);
+  }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
@@ -347,6 +353,9 @@
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
   }
   .py-3 {
     padding-block: calc(var(--spacing) * 3);

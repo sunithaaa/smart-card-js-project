@@ -19,39 +19,112 @@
             <input id="searchInput" placeholder="Search Products"
                 class="p-2 w-full bg-transparent outline-none text-gray-800 placeholder-gray-500" />
         </div>
-       <div class="flex justify-between items-center gap-6 font-bold">
-         <div>
-            🛒Cart(<span id="cartCount">0</span>)
-        </div>
-        <button id="themeToggle" type="button" class="flex items-center gap-2 rounded-full
+        <div class="flex justify-between items-center gap-6 font-bold">
+            <div>
+                🛒Cart(<span id="cartCount">0</span>)
+            </div>
+            <button id="themeToggle" type="button" class="flex items-center gap-2 rounded-full
            bg-gray-600 p-2 border border-gray-500
            hover:bg-gray-500 transition-colors">
-            <span id="themeIcon">☀️</span>
-            <span id="themeText" class="text-sm">Light Mode</span>
-        </button>
+                <span id="themeIcon">☀️</span>
+                <span id="themeText" class="text-sm">Light Mode</span>
+            </button>
 
-        <div>Login</div>
-       </div>
+            <div>Login</div>
+        </div>
     </header>
 
     <!-- Carousel section -->
-     <main class="p-6">
-       <section id="carouselSection" class="relative overflow-hidden">
+    <main class="p-6">
+        <section id="carouselSection" class="relative overflow-hidden">
             <div id="carouselSlides" class=""></div>
             <div class="flex items-center justify-center gap-10 text-3xl ">
-                <button id="prev"><</button>
-                <button id="next">></button>
+                <button id="prev"> < </button>
+                <button id="next"> > </button>
             </div>
         </section>
-     </main>
+    </main>
 
-     <!-- shop by category -->
-     <div class="p-6">
-           <h1 class="font-bold text-3xl"> Shop By Category </h1>
-           <div id="categoryContainer" class="grid grid-cols-6 gap-4 mt-6"></div>
-     </div>
+    <!-- shop by category -->
+    <div class="p-6">
+        <h1 class="font-bold text-3xl"> Shop By Category </h1>
+        <div id="categoryContainer" class="grid grid-cols-6 gap-4 mt-6"></div>
+    </div>
 
+    <!-- filters -->
+    <div class="p-6 flex justify-center gap-6 items-center">
+        <div>
+            <!-- category dropdown -->
+            <div>
+                <select id="categoryFilter" class="border p-4 rounded-lg mr-2">
+                    <option value="all">All Categories</option>
+                </select>
+            </div>
+        </div>
 
+        <!-- brand dropdwon -->
+        <div>
+            <select id="brandFilter" class="border rounded-lg p-4">
+                <option value="all">All Brands</option>
+            </select>
+        </div>
+
+        <div>
+            <!-- Price dropdown -->
+            <select id="priceFilter" class="border rounded-lg p-4">
+                <option value="all">Any Price</option>
+                <option value="0-500">Under ₹500</option>
+                <option value="500-1000">₹500 - ₹1,000</option>
+                <option value="1000-5000">₹1,000 - ₹5,000</option>
+                <option value="5000-10000">₹5,000 - ₹10,000</option>
+                <option value="10000-30000">₹10,000 - ₹30,000</option>
+                <option value="30000-50000">₹30,000 - ₹50,000</option>
+                <option value="50000-100000">₹50,000 - ₹1,00,000</option>
+            </select>
+        </div>
+        <div>
+            <!-- Rating dropdown -->
+            <select id="ratingFilter" class="border rounded-lg p-4">
+                <option value="all">Any Rating</option>
+                <option value="4.5">4.5★ & above</option>
+                <option value="4">4★ & above</option>
+                <option value="3">3★ & above</option>
+                <option value="2">2★ & above</option>
+            </select>
+        </div>
+        <div>
+            <!-- in / out of stock -->
+            <select id="stockFilter" class="border rounded-lg p-4">
+                <option value="all">All Products</option>
+                <option value="true">In Stock</option>
+                <option value="false">Out of Stock</option>
+            </select>
+        </div>
+        <div>
+            <!-- Discount -->
+            <select id="discountFilter" class="border rounded-lg p-4">
+                <option value="all">Any Discount</option>
+                <option value="10">10% & above</option>
+                <option value="20">20% & above</option>
+                <option value="30">30% & above</option>
+                <option value="40">40% & above</option>
+            </select>
+        </div>
+        <div>
+            <!-- sort by  -->
+            <select id="sortFilter" class="border rounded-lg p-4">
+                <option value="popularity">Popularity</option>
+                <option value="price-low-high">Price: Low to High</option>
+                <option value="price-high-low">Price: High to Low</option>
+                <option value="rating-high-low">Customer Rating</option>
+                <option value="discount-high-low">Discount</option>
+                <option value="newest">Newest Arrivals</option>
+            </select>
+        </div>
+        <div>
+            <button class="p-4 font-bold border rounded-lg">Clear Filters</button>
+        </div>
+    </div>
     <script src="./index.js" type="module"></script>
 </body>
 
