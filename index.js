@@ -49,10 +49,10 @@ function displayCarousel() {
             </button>
         </div>
 
-        <div class="w-1/2 flex justify-center">
+        <div class="w-1/2 flex justify-end items-center">
             <img src="${prod.image}"
                 alt="${prod.name}"
-                class="w-full h-64 object-contain">
+                class="w-full max-w-md h-64 object-contain">
         </div>
     </div>
             `;
@@ -63,12 +63,34 @@ function displayCarousel() {
 }
 displayCarousel()
 
-prevBtn.addEventListener("click",()=>{
+
+function showSlide() {
+
+    if (intiialIndex >= carouselSlides.children.length - 1) {
+        intiialIndex = 0
+    }
+    if (intiialIndex < 0) {
+        intiialIndex = carouselSlides.children.length - 1
+    }
+    Array.from(carouselSlides.children).forEach((eachSlide, index) => {
+
+        index === intiialIndex
+            ? eachSlide.style.display = "flex"
+            : eachSlide.style.display = "none"
+
+    });
+
+
+}
+
+prevBtn.addEventListener("click", () => {
     intiialIndex--
+    showSlide()
 })
 
-nextBtn.addEventListener("click",()=>{
+nextBtn.addEventListener("click", () => {
     intiialIndex++
+    showSlide()
 })
 
 console.log(getCategories)
