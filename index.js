@@ -4,6 +4,7 @@ const carouselSection = document.getElementById("carouselSection")
 const carouselSlides = document.getElementById("carouselSlides")
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next")
+const categoryContainer = document.getElementById("categoryContainer")
 
 // const categories = products.map((prod)=>prod.category)
 // console.log(categories)
@@ -93,4 +94,12 @@ nextBtn.addEventListener("click", () => {
     showSlide()
 })
 
+const categoryCards = getCategories.map((cat)=>{
+    return `<button class="border rounded-lg px-4 py-4 cursor-pointer" type="button">${cat.category}</button>`
+})
+categoryContainer.innerHTML = categoryCards.join("")
+
+categoryContainer.addEventListener("click",(e)=>{
+    console.log(e.target.textContent)
+})
 console.log(getCategories)
